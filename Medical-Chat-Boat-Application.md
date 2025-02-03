@@ -75,4 +75,3 @@ The Medical Chatbot is an AI-powered healthcare assistant built using Next.js. I
 - 🛠 Utilities: axios, dotenv, date-fns
 
 
-You can now copy this markdown text and use it in your GitHub wiki page.
