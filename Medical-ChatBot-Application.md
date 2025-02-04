@@ -74,4 +74,6 @@ The Medical Chatbot is an AI-powered healthcare assistant built using Next.js. I
 - 🎤 Audio Processing: web-speech-api, speech-to-text
 - 🛠 Utilities: axios, dotenv, date-fns
 
+# HOMEPAGE DESIG PROMPTS
+use these brand colors #050b2c,#ffa509,#ffffff to design a beautiful and splendid and colorful homepage that depict Medical Health Chatbot with icons from react icons and framer motion. Include necessary details to make it catchy
 
