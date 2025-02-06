@@ -1,6 +1,3 @@
-Here’s a refined version of your **Product Requirement Document (PRD)** with **React Context instead of Redux Toolkit** for client-state management:  
-
----
 
 # **Product Requirement Document (PRD) – E-Commerce Project**  
 
