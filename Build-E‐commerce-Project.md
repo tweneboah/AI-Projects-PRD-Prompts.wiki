@@ -106,10 +106,8 @@ The eCommerce platform is a web-based application built using **Next.js and Mong
 
 ### **Step 4: Payment Integration for Orders**
 
-- Integrate **Stripe** or **Paystack** for payment processing.
+- Integrate **Stripe**  for payment processing.
 - Set up the **checkout process** (address input, order summary, payment).
-- Implement **order model** in MongoDB to store order details.
-- On successful payment, store the order and generate a **confirmation receipt**.
 
 ---
 
@@ -126,5 +124,4 @@ The eCommerce platform is a web-based application built using **Next.js and Mong
 
 - Allow users to **track orders** and view order history.
 - Admins can **manage order statuses** and track shipments.
-- Implement **order status updates** and send email notifications for order changes.
-- Add **order cancellation** and **refund** functionality.
+- Implement **order status updates** 
