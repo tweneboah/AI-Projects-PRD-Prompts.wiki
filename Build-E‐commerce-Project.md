@@ -50,7 +50,6 @@ The eCommerce platform is a web-based application built using **Next.js and Mong
 ### **Frontend:**  
 ✅ **Next.js** – Fast and SEO-friendly SSR framework  
 ✅ **Tailwind CSS** – Modern styling framework  
-✅ **React Query** – Server-state management  
 ✅ **React Context API** – Client-state management  
 
 ### **Backend:**  
@@ -60,22 +59,10 @@ The eCommerce platform is a web-based application built using **Next.js and Mong
 
 ### **Other Integrations:**  
 ✅ **Authentication:** NextAuth.js (JWT-based)  
-✅ **Payments:** Stripe/Paystack  
+✅ **Payments:** Stripe 
 ✅ **File Storage:** Cloudinary (Product Images)  
 
 ---
-
-## **4.1 Role of React Query & React Context API**  
-
-### **React Query (Server-State Management)**  
-- Handles **fetching, caching, and synchronizing** data from the server.  
-- Used for **products, user profiles, orders**, and other API-based data.  
-- Improves performance with **background fetching and optimistic updates**.  
-
-### **React Context API (Client-State Management)**  
-- Manages **shopping cart, wishlist, and authentication status** globally.  
-- Ensures **state persistence** for a seamless user experience.  
-- Provides **lightweight state management** without the complexity of Redux.  
 
 # Project Development Order
 
