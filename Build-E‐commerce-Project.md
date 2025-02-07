@@ -25,6 +25,13 @@ The eCommerce platform is a web-based application built using **Next.js and Mong
 ✅ **Integrating AI : Product Description Generator**
 ✅ **Products Bulk Operations**
 ✅ **Import multiple products using a CSV or Excel file** 
+✅ ** comprehensive product analytics dashboard with graphs and summaries**
+* Key metrics cards (total products, total sales, total revenue, etc.)
+* Sales trends graph
+* Top selling products chart
+* Product category distribution
+* Stock level summary
+* Views/popularity metrics
 
 ### **3.3 Shopping Experience**  
 ✅ **Product search & filtering**  
