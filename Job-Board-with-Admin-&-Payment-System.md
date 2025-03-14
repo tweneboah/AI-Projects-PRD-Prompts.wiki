@@ -16,7 +16,7 @@
 
 ### 2. Job Posting (Paid Feature)  
 - Employers must **pay a one-time fee** before posting a job.  
-- Payment is handled through **Paystack or Stripe**.  
+- Payment is handled through **Stripe**.  
 - Once payment is successful, the job is **sent to admin for approval**.  
 
 ### 3. Admin Dashboard  
