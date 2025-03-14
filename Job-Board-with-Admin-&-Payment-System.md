@@ -55,4 +55,14 @@
 3. After payment, the job goes **to admin for approval**.  
 4. Once approved, the job appears on the platform.  
 
+## UI/UX Design
+Your role is to focus on redesigning the existing pages to make it more intuitive, eye catchy, modern user-friendly, and make it responsive, without modifying the existing logics. Use ejs with tailwindcss and include icons
+our brand colors. make it more colorful
+Primary Colors:
+
+##050b2c
+##ffa509
+#FFFFFF
+
+
  
